@@ -1,0 +1,10 @@
+<app-post-form (nuevoPost)="agregarPost($event)"></app-post-form>
+
+<div *ngFor="let post of posts; let i=index">
+
+<app-post-item
+[post]="post"
+[index]="i">
+</app-post-item>
+
+</div>
